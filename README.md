@@ -9,7 +9,7 @@ Traducción de fans **al español** de la novela visual *Act of God* (TeamSsoiSs
 
 | | |
 |---|---|
-| Versión | **en desarrollo** (actualizado el 2026-12-18) |
+| Versión | **0.1** (actualizado el 2026-12-18) |
 | Diálogos traducidos | **100.0%** (81.252 de 81.252) |
 | Diálogos revisados a mano | **0.03%** (27) |
 | Textos de interfaz | 3.099 |
