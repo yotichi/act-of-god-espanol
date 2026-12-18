@@ -1,0 +1,17 @@
+# Archivos que el juego genera o que son de trabajo: nunca se suben
+*.rpyc
+*.rpymc
+linea_actual.txt
+acciones.txt
+es_diagnostico.txt
+es_herramientas.rpy
+# datos privados del traductor (por si alguien los copia aquí)
+config.json
+chatgpt-auth.json
+chatgpt-host.json
+proyecto.db*
+.env
+# sistema
+Thumbs.db
+desktop.ini
+.DS_Store
